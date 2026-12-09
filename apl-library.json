@@ -1,20 +1,20 @@
 {
-  "name": "pytest_durations",
-  "package": "pytest-durations",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_durations — مكتبة pytest_durations للغة APL للغة APL",
-  "description": "مكتبة pytest_durations للغة APL. كلمات عربية للغة APL تلف حزمة pytest_durations.",
-  "entry": "pytest_durations_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-durations"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_durations"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_durations"
+ "name": "pytest_durations",
+ "package": "pytest-durations",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_durations للغة APL",
+ "description": "مكتبة pytest_durations للغة APL. كلمات عربية للغة APL تلف حزمة pytest_durations.",
+ "entry": "pytest_durations_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-durations"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_durations"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_durations"
 }
